@@ -2,24 +2,24 @@
 
 
 
-**Browser/version:** TODO
+**Browser/version:** Explorer
 
-**Date:** TODO
+**Date:** 12/6/2026
 
-**Page/path tested:** TODO
+**Page/path tested:** day-26/index.html
 
 Run the page in a browser. Replace every “Not yet tested” with what you actually observed and a result such as pass, fail, or fixed/retested. The expected column is a target, not proof. If you fix something, name the source file, the change, and the observed retest. Do not claim a pass before running the check.
 
 | Input or check and expected result | Actual observation | Result / repair / retest |
 | --- | --- | --- |
-| Initial page: visible input label and instructions; no unexpected error. | Not yet tested | Not yet tested |
-| Submit empty input: helpful feedback, no page reload. | Not yet tested | Not yet tested |
-| Submit only spaces: helpful feedback, no page reload. | Not yet tested | Not yet tested |
-| Submit `  Sky  `: greeting uses `Sky` without surrounding spaces. | Not yet tested | Not yet tested |
-| Submit `<b>Sky</b>`: literal text appears; no HTML interpretation. | Not yet tested | Not yet tested |
-| Tab/Enter: focus is visible; Enter in the input submits and the input stays usable. | Not yet tested | Not yet tested |
-| 320 px and 1280 px: readable content and usable controls without horizontal scrolling. | Not yet tested | Not yet tested |
-| Console through load/submissions: no unexpected JavaScript errors. | Not yet tested | Not yet tested |
+| Initial page: visible input label and instructions; no unexpected error. | tested. good |
+| Submit empty input: helpful feedback, no page reload. | tested, it says-Please enter a nickname before submitting. |
+| Submit only spaces: helpful feedback, no page reload. | tested-Please enter a nickname before submitting. |
+| Submit `  Sky  `: greeting uses `Sky` without surrounding spaces. | tested-Hello, ' sky '! Welcome to our Chinese Currency Learning Activity! | tested-Hello, 'sky'! Welcome to our Chinese Currency Learning Activity! |
+| Submit `<b>Sky</b>`: literal text appears; no HTML interpretation. | tested=Hello, `<b>Sky</b>`! Welcome to our Chinese Currency Learning Activity |
+| Tab/Enter: focus is visible; Enter in the input submits and the input stays usable. | tested-Please enter a nickname before submitting.|
+| 320 px and 1280 px: readable content and usable controls without horizontal scrolling. | tested-good |
+| Console through load/submissions: no unexpected JavaScript errors. | tested-good  |
 
 ## One finding
 
