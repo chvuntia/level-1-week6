@@ -1,3 +1,67 @@
 /* Day 26 TODO: add readable spacing, wrapping, and responsive layout. */
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+
+{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+/* Main content layout */
+main {
+  width: 100%;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* Form spacing */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Visible keyboard focus */
+input:focus,
+button:focus {
+  outline: 3px solid #e67e22;
+  outline-offset: 3px;
+}
+
+/* Responsive layout */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  main {
+    margin: 10px auto;
+    padding: 16px;
+  }
+}

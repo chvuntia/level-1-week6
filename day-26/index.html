@@ -8,11 +8,26 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Day 26 — TODO: your own title</h1></header>
+  <header><h1>World Currency Explorer</h1></header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
+    <p>Welcome to the World Currency Explorer! Imagine you are planning
+    a trip around the world. Enter a country you would like to visit
+    and discover the currency used there.</p>
     <!-- TODO: build the required semantic content and accessible controls/results. -->
   </main>
+
+<form id="currency-form">
+  <label for="currency-input">Enter your nickname:</label>
+  <input type="text" id="currency-input">
+
+  <button type="submit">Submit</button>
+
+  <p id="feedback" role="status"></p>
+
+
+  <p id="feedback" role="status" aria-live="polite"></p>
+</main>
+
   <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
 </body>
 </html>
