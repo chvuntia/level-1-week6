@@ -22,17 +22,19 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 ## Explain your own work
 
 - Your object shape and three fictional records: Each activity object has three properties: title (a string), topic (a string), and minutes (a number). My three fictional activities are exploring the Chinese Yuan, discovering the Japanese Yen, and learning about the British Pound.
-- Explain `activities[0]` versus `activities[0].title` using your values: 
-- Your render function and selected container/status IDs: TODO
-- Why clear before looping? TODO
-- Actual repeat/empty-array test and how you restored initial display: TODO
-- Issue/repair/retest or honest no-issue finding: TODO
+- Explain `activities[0]` versus `activities[0].title` using your values: activities[0] returns the entire first object, including its title, topic, and minutes. activities[0].title returns only the title, which is "Explore the Chinese Yuan".
+- Your render function and selected container/status IDs: My render function is called renderActivities(items). It displays each activity using the title, topic, and duration. My list ID is activity-list, and my status paragraph ID is activity-status.
+- Why clear before looping? I used .replaceChildren() before the loop to clear the previous activities. This prevents duplicate rows when the function is called more than once.
+- Actual repeat/empty-array test and how you restored initial display: - Calling renderActivities(activities) again kept the list at three activities without duplicates.
+- Calling renderActivities([]) removed all three rows and changed the count to zero.
+- Calling renderActivities(activities) again restored the original three activities.
+- Issue/repair/retest or honest no-issue finding: No issues were found during my final test. I checked the initial display, repeated rendering, and empty-array rendering. All three tests worked as expected.
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [y] Required behavior works in this day's own page.
+- [y] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [y] These explanations match your own element/function names and data.
+- [y] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
