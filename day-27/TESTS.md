@@ -12,13 +12,13 @@ Run the page in a browser. Replace every “Not yet tested” with what you actu
 
 | Input or check and expected result | Actual observation | Result / repair / retest |
 | --- | --- | --- |
-| Before push: array has exactly three own fictional title strings. | Not yet tested | Not yet tested |
-| Index `0`: first title and starting length are observed and recorded. | Not yet tested | Not yet tested |
-| After one push: source array has four titles; observed length is four. | Not yet tested | Not yet tested |
-| Initial render: four rows match the array titles and count. | Not yet tested | Not yet tested |
-| Call renderTitles again with same array: still four rows, no duplicates or source growth. | Not yet tested | Not yet tested |
-| 320 px and 1280 px: readable list/status without horizontal scrolling. | Not yet tested | Not yet tested |
-| Console through load/repeat render: no unexpected JavaScript errors. | Not yet tested | Not yet tested |
+| Before push: array has exactly three own fictional title strings. | tested, did initially, then disappeared |  tested |
+| Index `0`: first title and starting length are observed and recorded. |  tested, good| tested, good |
+| After one push: source array has four titles; observed length is four. | tested, did initially, then disappeared
+| Initial render: four rows match the array titles and count. | tested, did initially, then disappeared | tested |
+| Call renderTitles again with same array: still four rows, no duplicates or source growth. | tested | tested |
+| 320 px and 1280 px: readable list/status without horizontal scrolling. | tested,good | tested, good |
+| Console through load/repeat render: no unexpected JavaScript errors. | tested,good |  tested, good |
 
 ## One finding
 

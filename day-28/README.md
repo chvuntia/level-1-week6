@@ -21,8 +21,8 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your object shape and three fictional records: TODO
-- Explain `activities[0]` versus `activities[0].title` using your values: TODO
+- Your object shape and three fictional records: Each activity object has three properties: title (a string), topic (a string), and minutes (a number). My three fictional activities are exploring the Chinese Yuan, discovering the Japanese Yen, and learning about the British Pound.
+- Explain `activities[0]` versus `activities[0].title` using your values: 
 - Your render function and selected container/status IDs: TODO
 - Why clear before looping? TODO
 - Actual repeat/empty-array test and how you restored initial display: TODO
