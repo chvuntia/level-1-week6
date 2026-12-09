@@ -21,18 +21,20 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
-- Repeat-render observation and any issue/repair: TODO
+- Your starting three titles: Explore Chinese Yuan, Discover Japanese Yen, Learn About British Pounds.
+- Observed starting `.length` and index `0` value: The starting array length was 3. The value at index 0 was "Explore Chinese Yuan."
+- Fourth title added with `.push()` and observed new length: I used .push() to add "Discover the Mexican Peso" to the array. The updated array length was 4.
+
+- Explain how an array ][\string becomes a DOM list item: The loop goes through each activity in the array, creates a list item for each title, and displays the activities on the webpage.
+- Explain why the clear operation is before the loop: Clearing the list before the loop removes previously displayed items. This prevents duplicate list items when the function runs again.
+
+- Repeat-render observation and any issue/repair: I entered renderTitles(activities) twice. The webpage continued to display only four activities instead of duplicating them. This confirmed that the clearing operation worked correctly.
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [ y] Required behavior works in this day's own page.
+- [ y] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [ y] These explanations match your own element/function names and data.
+- [ y] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.

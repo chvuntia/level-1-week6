@@ -1,3 +1,48 @@
 /* Day 27 TODO: add readable spacing, wrapping, and responsive layout. */
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 15px;
+  line-height: 1.5;
+  background-color: #fffaf5;
+}
+
+main {
+  max-width: 700px;
+  margin: auto;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Keyboard focus */
+*:focus {
+  outline: 2px solid orange;
+}
+
+/* Smaller screens */
+@media (max-width: 480px) {
+  body {
+    margin: 10px;
+    padding: 5px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
+
+What this accomplishes
+- Adds spacing so the page is easy to read.
+- Keeps the content from getting too wide.
+- Makes the heading smaller on phones.
+- Adds an orange outline when you navigate with your keyboard.
+Save with Ctrl + S.
+
+Then test at 320px and 1280px. No complicated CSS needed!
+Ad
+Ad options
+Learn more

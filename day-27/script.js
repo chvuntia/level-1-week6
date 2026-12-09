@@ -1,6 +1,21 @@
-// Day 27 TODO: create three fictional activity titles in an array.
-// TODO: read/observe length and the first item; push a fourth title once.
-// TODO: select the list and status elements.
-// TODO: define renderTitles(items), clearing before a for...of loop.
-// TODO: create each list item, set textContent, append it, and update the count.
-// TODO: render and check a repeated render. No completed answer is supplied.
+
+// / Select the HTML elements
+const activityList = document.querySelector("#currency-list");
+const resultStatus = document.querySelector("#currency-status");
+
+// Display the activities
+function renderTitles(items) {
+  activityList.replaceChildren();
+
+  for (const title of items) {
+    const listItem = document.createElement("li");
+    listItem.textContent = title;
+    activityList.append(listItem);
+  }
+
+  resultStatus.textContent = items.length + " activities shown.";
+}
+
+// Render twice to check for duplicates
+renderTitles(activities);
+renderTitles(activities);

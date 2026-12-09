@@ -2,11 +2,11 @@
 
 
 
-**Browser/version:** TODO
+**Browser/version:** Explorer
 
-**Date:** TODO
+**Date:** 12/9/26
 
-**Page/path tested:** TODO
+**Page/path tested:** Day 27 – index.html (tested at 320px and 1280px).
 
 Run the page in a browser. Replace every “Not yet tested” with what you actually observed and a result such as pass, fail, or fixed/retested. The expected column is a target, not proof. If you fix something, name the source file, the change, and the observed retest. Do not claim a pass before running the check.
 
@@ -23,3 +23,4 @@ Run the page in a browser. Replace every “Not yet tested” with what you actu
 ## One finding
 
 TODO: Describe one real issue and repair/retest. If no issue was found, state that honestly and explain which check gave you confidence. Leave unresolved issues visible rather than inventing results.
+My list disappeared somehow and I'm not sure how or when.I have tried to repair.

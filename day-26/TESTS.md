@@ -10,7 +10,7 @@
 
 Run the page in a browser. Replace every “Not yet tested” with what you actually observed and a result such as pass, fail, or fixed/retested. The expected column is a target, not proof. If you fix something, name the source file, the change, and the observed retest. Do not claim a pass before running the check.
 
-| Input or check and expected result | Actual observation | Result / repair / retest |
+| Input or check and expected result | Actual observation | Result / repair /   retest |
 | --- | --- | --- |
 | Initial page: visible input label and instructions; no unexpected error. | tested. good |
 | Submit empty input: helpful feedback, no page reload. | tested, it says-Please enter a nickname before submitting. |

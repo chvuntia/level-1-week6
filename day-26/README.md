@@ -1,4 +1,5 @@
-# Day 26: Read a nickname from a form
+
+ # Day 26: Read a nickname from a form
 
 **Class:** Monday, November 30, 2026
 
@@ -21,16 +22,16 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Fictional activity and own element IDs: TODO
-- Why read the current `.value` inside the handler? TODO
-- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: TODO
-- One issue/repair/retest, or honest no-issue finding: TODO
+- Fictional activity and own element IDs: My activity is a Currency Learning Activity where visitors enter a fictional nickname to receive a welcome greeting. My element IDs are currency-form, currency-input, and feedback.
+- Why read the current `.value` inside the handler? Reading .value inside the submit handler makes sure JavaScript gets the most recent information entered by the visitor when they submit the form.
+- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: When the visitor submits the form, the submit event activates the event handler. preventDefault() stops the page from reloading. .value.trim() reads the nickname and removes extra spaces. The if statement checks whether the input is empty. If it is empty, a helpful message appears. If a nickname is entered, a welcome greeting appears using textContent.
+- One issue/repair/retest, or honest no-issue finding: initially, nothing would load, regardless of what was submitted. I went back and made a change in my code to fix the problem.
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [ Y] Required behavior works in this day's own page.
+- [Y ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [Y ] These explanations match your own element/function names and data.
+- [Y ] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
