@@ -21,18 +21,18 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your fictional collection and useful test queries (one/multiple/zero): TODO
-- Explain findActivities parameters, returned value, and why the result is a new array: TODO
-- Trace a real query from form value to matching collection to visible rows: TODO
-- Explain the separate search/render responsibilities: TODO
-- What confirms the source array still has its original three objects? TODO
-- Issue/repair/retest or honest no-issue finding: TODO
+- Your fictional collection and useful test queries (one/multiple/zero): My three activities cover China, global currencies, and Japan. Searching panda returns one result, currency returns two, and elephant returns zero.
+- Explain findActivities parameters, returned value, and why the result is a new array: It accepts an array and a search query. It returns a new array containing matching activities without changing the original.
+- Trace a real query from form value to matching collection to visible rows: I enter panda, submit the form, and JavaScript finds the matching title. The result is then displayed on the webpage.
+- Explain the separate search/render responsibilities: findActivities() searches. renderActivities() displays the results.
+- What confirms the source array still has its original three objects? activities.length remains 3 after searching, confirming the original array is unchanged.
+- Issue/repair/retest or honest no-issue finding: No issues were found during final testing. One-result, multiple-result, no-match, and empty-search tests worked as expected.
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [y ] Required behavior works in this day's own page.
+- [ y] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [y ] These explanations match your own element/function names and data.
+- [y ] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.

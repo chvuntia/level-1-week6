@@ -1,3 +1,67 @@
 /* Day 29 TODO: add readable spacing, wrapping, and responsive layout. */
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 15px;
+  line-height: 1.5;
+  background-color: #fffaf5;
+  color: #333;
+}
+
+main {
+  max-width: 700px;
+  margin: auto;
+}
+
+form {
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 8px;
+  margin-bottom: 10px;
+  max-width: 100%;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #f4a261;
+  border: none;
+  cursor: pointer;
+}
+
+li {
+  margin-bottom: 12px;
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+
+/* Visible keyboard focus */
+*:focus {
+  outline: 3px solid orange;
+  outline-offset: 3px;
+}
+
+/* Responsive layout */
+@media (max-width: 480px) {
+  body {
+    margin: 10px;
+    padding: 5px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
