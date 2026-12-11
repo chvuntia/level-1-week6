@@ -1,18 +1,69 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Workshop finder — incomplete starter</title>
+  <title>Currency Workshop Finder</title>
+
+  <!-- Connect CSS -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- Connect JavaScript -->
   <script src="script.js" defer></script>
 </head>
+
 <body>
-  <header><h1>TODO: your fictional workshop finder</h1></header>
+
+  <!-- Header -->
+  <header>
+    <h1>Currency Workshop Finder</h1>
+    <p>Explore currencies from around the world!</p>
+  </header>
+
+  <!-- Main content -->
   <main>
-    <p>Incomplete starter. Follow this folder's README to plan, build, test, and publish your own app.</p>
-    <!-- TODO: labeled search form, result container, polite status, and useful instructions. -->
+
+    <section>
+      <h2>Find a Workshop</h2>
+
+      <p>
+        Enter a word or topic to search for a workshop.
+        Leave the search empty and submit to see all workshops.
+      </p>
+
+      <!-- Search form -->
+      <form id="workshop-search-form">
+        <label for="workshop-search">Search workshops:</label>
+
+        <input
+          type="text"
+          id="workshop-search"
+          name="workshop-search"
+          placeholder="Example: Chinese"
+        >
+
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- Workshop results -->
+    <section>
+      <h2>Available Workshops</h2>
+
+      <p id="workshop-status" role="status" aria-live="polite">
+        Loading workshops...
+      </p>
+
+      <ul id="workshop-list"></ul>
+    </section>
+
   </main>
-  <footer><p><a href="../index.html">Back to Week 6</a></p></footer>
+
+  <!-- Footer -->
+  <footer>
+    <p>Learn something new about currencies around the world!</p>
+  </footer>
+
 </body>
 </html>

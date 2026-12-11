@@ -8,12 +8,32 @@ This is an independent app inside the same public `level1-week6` repository as y
 
 ## 1. Plan your app
 
-- Theme and intended visitor: TODO
-- User story (“As a ..., I want ..., so that ...”): TODO
-- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: TODO
-- Three original fictional workshop objects: TODO
-- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): TODO
-- Planned exact queries for one match, multiple matches, and no match: TODO
+- Theme and intended visitor: Currencies around the world. Visitors who want to learn general knowledge about currencies.
+- User story (“As a ..., I want ..., so that ...”): As a visitor, I want to search currency workshops so that I can find topics I am interested in learning about.
+
+
+- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: All three workshops appear when the page first loads.
+
+-Searching for a matching word displays matching workshops.
+
+-Searching for a word with no matches displays a helpful message.
+
+-Submitting an empty search restores all three workshops.
+
+-Pressing Enter submits the search.
+
+- Three original fictional workshop objects:
+
+ -Explore Chinese Currency — topic: China — minutes: 10
+
+-Discover Currency Around the World — topic: Global currencies — minutes: 15
+
+-Learn About Japanese Currency — topic: Japan — minutes: 12
+
+- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): title, topic, and minutes.
+
+- Planned exact queries for one match, multiple matches, and no match: 
+One match: Chinese, Multiple matches: Currency, No match: Elephant.
 
 Choose titles so a meaningful fragment can match at least two. Display each title and both useful properties. Keep the original array as the complete collection throughout searching. Do not collect real names, contact details, or other private information.
 
@@ -39,11 +59,16 @@ Edit `mini-project/index.html`, `style.css`, and `script.js` from the repository
 
 Complete the local table in [TESTS.md](TESTS.md) with actual observations: initial all, one/multiple/no matches, mixed case, surrounding spaces, blank and whitespace reset, repeated renders, original data preserved, labels, keyboard/focus, polite status, both widths, and no unexpected Console errors. Record the exact queries and any repair/retest. Never mark an unrun check as passed.
 
-- Your actual function/element names: TODO
-- Explain your object shape and displayed properties: TODO
-- Trace one real query from form value to returned array to rows/status: TODO
-- Explain why search returns data and render changes the DOM: TODO
-- Local finding/repair or honest no-issue finding: TODO
+- Your actual function/element names: findWorkshops(), renderWorkshops(), workshop-search-form, workshop-search, workshop-list, and workshop-status.
+
+
+- Explain your object shape and displayed properties: Each workshop object contains a title (string), topic (string), and minutes (number). All three properties are displayed.
+
+- Trace one real query from form value to returned array to rows/status: When I enter Chinese and submit, the form passes the value to findWorkshops(). It returns one matching workshop. renderWorkshops() displays that workshop and updates the status to show one result.
+
+- Explain why search returns data and render changes the DOM: The search function returns a new array without changing the original collection. The render function updates the webpage by creating and displaying the matching rows.
+
+- Local finding/repair or honest no-issue finding: To be completed after testing the workshop finder in the browser.
 
 ## 5. Publish your app
 
