@@ -2,7 +2,7 @@
 
 
 
-**Browser/version:** Explorer 
+**Browser/version:** Microsoft Edge 159.0.0.0
 
 **Date:** 12/9/26
 

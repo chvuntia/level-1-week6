@@ -2,7 +2,7 @@
 
 Review the existing Day 29 app. These are regression/workflow observations; Assignment 2 separately records the deployed mini-project checks.
 
-**Browser/version:** Explorer
+**Browser/version:** Microsoft Edge 159.0.0.0
 
 **Date:** 12/10/2026
 
