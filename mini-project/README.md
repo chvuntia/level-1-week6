@@ -73,7 +73,7 @@ Complete the local table in [TESTS.md](TESTS.md) with actual observations: initi
 ## 5. Publish your app
 
 1. Inspect `git status` and `git diff` for unintended/private files. Commit intended work, push, and inspect the latest files on GitHub. No artificial commit count is required.
-2. In your own public student repository, choose Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. Do not choose the mini-project directory as the source; the root landing page already links to it.
+2. In your own public student repository, choose Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save. Do not choose / the mini-project directory as the source; the root landing page already links to it.
 3. Wait for a successful deployment, open the actual site, and follow its mini-project link. The usual URL is `https://YOUR-USERNAME.github.io/level1-week6/mini-project/`. Verify it rather than leaving the example username. Check Pages/Actions and relative paths if it returns 404.
 4. Complete the separate **deployed** table in TESTS.md at the live URL. Repeat the required behavior/keyboard/layout/Console checks there; local passes are not proof of a successful deployment.
 5. Write the actual live URL here and in the root README. Record which source-code commit the tested deployment used. Commit/push the test notes and check the latest Pages status/site. Documentation may add a later commit; identify the source tested and retest if code changes.
